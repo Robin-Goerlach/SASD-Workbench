@@ -11,6 +11,7 @@ For architectural or data-model changes, read:
 - `docs/030_Architektur_Dokument.md`
 - `docs/040_Database_Design.md`
 - `docs/045_Cross_Cutting_Features.md`
+- `docs/046_Study_Workflows_and_Personal_Development.md` (QS/ST/WC/PT and acceptance cases)
 - `docs/050_Development_Roadmap.md`
 - `docs/060_Developer_Guide.md`
 - `docs/070_Test_Strategy.md`
@@ -84,3 +85,7 @@ A change is not complete until:
 5. public core classes/methods have useful XML documentation;
 6. the change does not introduce avoidable profile- or host-specific coupling into the Core;
 7. relevant documentation is updated when architecture or requirements change.
+
+## Study and practice workflow constraints
+
+For QS/ST/WC/PT work, read 046 and reference requirement IDs in the implementation and PR. Reuse Entry/templates/typed relations before creating new storage. Study kind, scope, workflow, evidence state and origin are independent; preserve identity on expansion and promotion. Never create an unrelated QuickStudy store or duplicate a study solely because it is a side track. Keep persistent links distinct from navigation state; preserve unsaved work, support safe return and guard hierarchical cycles. Keep scripture, original-language interpretation and spiritual content in the specialist profile; compare attributed evidence and interpretations without imposing doctrine. Practice is voluntary, no moral or spiritual scoring, rankings, guilt messages or coerced participation. Do not expose private reflections through logs, search previews, ordinary shared exports, notifications, telemetry, AI or sync; implement and test the actual privacy boundary before advertising it. Use fictional fixtures only. Do not claim encryption, mobile/sync, dedicated study UX or other features before implementation and acceptance. Keep V1 acceptance results factual. Update the linked requirements, architecture, persistence, roadmap and tests and both language variants where present.

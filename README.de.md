@@ -138,7 +138,7 @@ Die gemeinsame Workbench-Roadmap umfasst wiederverwendbare Fähigkeiten, die aus
 
 Für Forschungsfragen, Quelleneinträge, Beobachtungen, Hypothesen und typisierte Beziehungen existieren bereits neutrale V1-Bausteine. Zeitachsen, verallgemeinerte Ressourcen, Annotationen, Kontext-Snapshots und strukturierte Messwerte bleiben Aufgaben für spätere Roadmap-Phasen.
 
-Der gemeinsame Core enthält keine medizinische, biblische, Linux-spezifische oder anderweitig profilspezifische Interpretation.
+Geplant sind Schnellerfassung von Fragen, Forschungsabzweigungen mit Rückkehr, wiederverwendbare Wort-/Begriffsstudien sowie freiwillige Übung und Reflexion. Dies sind Anforderungen, keine bereits implementierten Funktionen; siehe [046](docs/046_Study_Workflows_and_Personal_Development.de.md). Bibelstellen, Sprach-/Theologieinhalte und geistige Entwicklung bleiben Fachprofil-Verantwortung. Der gemeinsame Core enthält keine medizinische, biblische, Linux-spezifische oder anderweitig profilspezifische Interpretation.
 
 ---
 
@@ -213,6 +213,7 @@ Zentrale Projektdokumentation:
 - [030 – Architektur](docs/030_Architektur_Dokument.md)
 - [040 – Datenbankdesign](docs/040_Database_Design.md)
 - [045 – Querschnittsfunktionen](docs/045_Cross_Cutting_Features.md)
+- [046 – Studienabläufe und persönliche Entwicklung](docs/046_Study_Workflows_and_Personal_Development.de.md) ([English](docs/046_Study_Workflows_and_Personal_Development.md))
 - [050 – Entwicklungsroadmap](docs/050_Development_Roadmap.md)
 - [060 – Entwicklerleitfaden](docs/060_Developer_Guide.md)
 - [070 – Teststrategie](docs/070_Test_Strategy.md)

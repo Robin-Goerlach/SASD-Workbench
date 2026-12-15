@@ -50,6 +50,10 @@ Beispiele:
 | CF-006 | Context Snapshots | V3 | Datenmodell vorbereiten, nicht implementieren |
 | CF-007 | Resource / Media Library & Annotations | V2 | Attachments bleiben V1-Basis |
 | CF-008 | Structured Data Blocks / Measurements / Tables | V2/V3 | V1 bleibt Markdown-first |
+| CF-009 | Quick Capture & Study Lifecycle | früher Ausbau nach V1 | Entry/Template als Basis |
+| CF-010 | Branching Research & Return Context | früher Ausbau nach V1 | typisierte Links als Basis |
+| CF-011 | Word & Concept Knowledge | früher Vorlagenausbau, strukturiert V2/V3 | Entry/Source/Relation als Basis |
+| CF-012 | Voluntary Practice & Reflection | gestuft nach V1, Datenschutz-Gate | keine private Spezialfunktion zugesagt |
 
 ---
 
@@ -651,3 +655,17 @@ Die SASD Workbench wird damit nicht als Sammlung getrennt entwickelter Notizprog
 Fachprojekte wie Biblical Research Notebook, Health Research Notebook, Linux Admin Workbench oder Lab Workbench liefern konkrete Anforderungen. Der gemeinsame Core übernimmt daraus nur die abstrahierbaren Mechanismen.
 
 Das reduziert Doppelentwicklung, verbessert Testbarkeit und ermöglicht, dass spätere SASD Workbench-Anwendungen voneinander profitieren, ohne ihre fachliche Eigenständigkeit zu verlieren.
+
+## 18. CF-009–012 – Studienabläufe aus dem Biblical Research Notebook (2026-12-15)
+
+[Anforderungssupplement mit IDs und Abnahmefällen](046_Study_Workflows_and_Personal_Development.de.md).
+
+**CF-009 (QS):** Frage sofort offline erfassen, später klassifizieren, pausieren/fortsetzen, Umfang ohne ID-Wechsel erweitern; Forschungsfrage und Quellen aus CF-002/005 wiederverwenden. Allgemein einsetzbar für spontane Forschungs-, Lern- und Fehlerfragen.
+
+**CF-010 (ST):** Abzweigung aus Quelle/Entry, Ursprungsanker, Rückkehr, Wiedervorlage, bestehende Studie statt Kopie, mehrere Ursprünge, Backlinks und sichere Graphtraversierung. Erweitert CF-004, nicht eine zweite Hierarchie neben Collections. Allgemein einsetzbar z. B. bei Fehlersuche oder Quellenkritik.
+
+**CF-011 (WC):** Wiederverwendbare Begriffs- und Bedeutungsdatensätze, Aliase, Quellen/Fundstellen, unterschiedliche Sichtweisen, eigene Schlussfolgerungen und Rückverweise. Fachsprache, Originaltext-/Bibelvergleich und Theologie bleiben Profil; generische Begriffsverwaltung ist auch für Engineering und Sprachenlernen plausibel.
+
+**CF-012 (PT):** Selbst gewählte Ziele, editierbare Übungspläne, optionale Reflexion, Wiedervorlage und Verweis zurück zur Forschung. Allgemeine Lern-/Praxisverwaltung ist Kandidat für Core oder wiederverwendbares Modul, keine Zusage über neue Tabellen oder Core-Aufnahme. Geistige Trainingsinhalte, Predigtdienst und Deutung bleiben Profil. Keine moralischen Scores, Ranking, Zwang oder private Textlecks; Datenschutz-Gate vor sensibler Nutzung.
+
+Alle vier Fähigkeiten unterliegen §15. Zuerst Vorlagen und bestehende Bausteine nutzen, dedizierte strukturierte Dienste nur bei Bedarf. Mobil, Sync, KI und Benachrichtigung sind gesonderte spätere Host-/Architekturentscheidungen. Die Versionszuordnung in §12 bleibt für CF-001–008 bestehen; CF-009–012 sind zusätzliche geplante Ausbauschritte, keine rückwirkenden V1-Pflichten.

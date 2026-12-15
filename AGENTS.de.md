@@ -11,6 +11,7 @@ Bei Änderungen an Architektur oder Datenmodell sind folgende Dokumente zu lesen
 - `docs/030_Architektur_Dokument.md`
 - `docs/040_Database_Design.md`
 - `docs/045_Cross_Cutting_Features.md`
+- `docs/046_Study_Workflows_and_Personal_Development.de.md` (QS/ST/WC/PT und Abnahmefälle)
 - `docs/050_Development_Roadmap.md`
 - `docs/060_Developer_Guide.md`
 - `docs/070_Test_Strategy.md`
@@ -84,3 +85,7 @@ Eine Änderung ist erst abgeschlossen, wenn:
 5. öffentliche Core-Klassen und -Methoden eine nützliche XML-Dokumentation besitzen;
 6. die Änderung keine vermeidbare profil- oder hostspezifische Kopplung in den Core einführt;
 7. die relevante Dokumentation bei Änderungen an Architektur oder Anforderungen aktualisiert wurde.
+
+## Vorgaben für Studien- und Übungsabläufe
+
+Für QS/ST/WC/PT 046 lesen und Anforderungs-IDs in Umsetzung und PR referenzieren. Entry/Vorlagen/typisierte Beziehungen vor neuer Speicherung wiederverwenden. Studienart, Umfang, Arbeitsstatus, Erkenntnisstand und Herkunft sind unabhängig; ID bei Erweiterung und Verselbstständigung erhalten. Kein isolierter QuickStudy-Speicher und keine Duplikate nur wegen eines Side Tracks. Persistierte Links vom Navigationszustand trennen; Entwürfe sichern, Rückkehr ermöglichen, Hierarchiezyklen verhindern. Bibelstellen, Urtextinterpretation und geistige Inhalte im Fachprofil halten; zugeordnete Belege und Auslegungen ohne Lehrzwang vergleichen. Übungen freiwillig, keine moralischen/geistigen Punkte, Ranglisten, Schuldzuweisungen oder erzwungene Teilnahme. Private Reflexionen nicht über Logs, Suchvorschauen, gewöhnliche geteilte Exporte, Benachrichtigungen, Telemetrie, KI oder Sync offenlegen; tatsächliche Datenschutzgrenze vor Bewerbung implementieren und testen. Nur fiktive Testdaten. Verschlüsselung, Mobil/Sync, dedizierte Studienoberfläche und andere Funktionen nicht vor Umsetzung/Abnahme behaupten. V1-Abnahmeergebnisse müssen Tatsachen bleiben. Verknüpfte Anforderungen, Architektur, Persistenz, Roadmap, Tests und vorhandene Sprachfassungen aktualisieren.

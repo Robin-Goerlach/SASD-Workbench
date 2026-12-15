@@ -38,6 +38,7 @@
 21. [Anhang A: Initiale Vorlagen aus Anwendersicht](#21-anhang-a-initiale-vorlagen-aus-anwendersicht)  
 22. [Anhang B: Kompakte Anforderungsliste](#22-anhang-b-kompakte-anforderungsliste)  
 23. [Zusammenfassung](#23-zusammenfassung)  
+24. [Studienabläufe und persönliche Entwicklung](#24-ergänzung-2026-12-15--studienabläufe-und-persönliche-entwicklung)  
 
 ---
 
@@ -1437,6 +1438,8 @@ Das Prompt-Profil verwaltet KI-Prompts, Modellvergleiche, Ergebnisse, Varianten 
 
 Dieses Profil unterstützt langfristige Themenrecherche, Bibelstellen, Quellen, Argumentationsketten, offene Fragen, Zwischenfazits und Export nach Markdown/Obsidian/DokuWiki.
 
+Das Profil soll ebenso spontane Fragen ohne umfangreiche Vorbereitung aufnehmen. Anwender können beim Lesen abzweigen, vorhandene Wort-/Begriffsuntersuchungen wiederverwenden und an die ursprüngliche Stelle zurückkehren. Ein Kurzstudium kann ohne erneute Dateneingabe wachsen. Freiwillige persönliche Ziele und Übungen sollen Erkenntnisse in die Lebenspraxis übertragen; die Anwendung bewertet keine geistige Reife und erzwingt keine Auslegung. Siehe [§24](#24-ergänzung-2026-12-15--studienabläufe-und-persönliche-entwicklung) und [046](046_Study_Workflows_and_Personal_Development.de.md).
+
 ## 12.7 Recipe- und Food-&-Health-Profil
 
 Dieses Profil unterstützt Rezeptentwicklung, Varianten, Verträglichkeit, persönliche Beobachtungen und optional Blutwerte. Es bleibt klar von medizinischer Diagnose und Therapieempfehlung abgegrenzt.
@@ -1993,3 +1996,7 @@ Die wichtigste Priorisierung lautet:
 5. Erst später Team, Sync, Verschlüsselung, KI und Profi-Compliance-Funktionen.
 
 Damit bleibt das Projekt realistisch, schnell nutzbar und zugleich strategisch ausbaufähig.
+
+# 24. Ergänzung 2026-12-15 – Studienabläufe und persönliche Entwicklung
+
+Die Produktvision umfasst spontane Kurzstudien, wiederaufnehmbare Forschungsabzweigungen, quellenbasierte Wort-/Begriffsstudien und freiwillige persönliche Anwendung von Erkenntnissen. Die Ziele und Anwenderanforderungen QS-001–016, ST-001–008, WC-001–007 und PT-001–010 stehen im [Anforderungssupplement](046_Study_Workflows_and_Personal_Development.de.md). Es konkretisiert insbesondere LH-011, LH-012, LH-013, LH-030, LH-041, LH-075 sowie lokale Datenhoheit und Portabilität. Keine separate Projektanlage für jede Frage, kein Duplizieren bei wachsendem Umfang, keine erzwungene Lehrmeinung oder moralische Bewertung. Frühe Nutzbarkeit vor komplexer Automatisierung; V1-Abnahme und spätere Mobil-/Sync-Grenzen bleiben bestehen.

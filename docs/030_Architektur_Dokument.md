@@ -50,7 +50,8 @@
 33. [Anhang B: Beispielhafte Interfaces](#33-anhang-b-beispielhafte-interfaces)
 34. [Anhang C: Beispielhafte Datenbanktabellen](#34-anhang-c-beispielhafte-datenbanktabellen)
 35. [Anhang D: Architektur-Checkliste](#35-anhang-d-architektur-checkliste)
-36. [Zusammenfassung](#36-zusammenfassung)
+36. [Zusammenfassung](#36-zusammenfassung)  
+37. [Erweiterbare Studienabläufe](#37-architekturergänzung--erweiterbare-studienabläufe-2026-12-15)
 
 ---
 
@@ -867,6 +868,8 @@ Ab Version 3.0:
 - Eintragstypen je Profil,
 - Statusmodelle je Profil,
 - Templates je Profil.
+
+Künftige Studien- und Übungsabläufe verwenden gemeinsame Entry-/Relation-/Template-Dienste, statt pro Profil eigene Persistenz und Navigation nachzubauen. Der Fachadapter stellt biblische Referenzen und Editionen, Sprachdaten und fachspezifische Vorlagen bereit; er entscheidet nicht automatisch über die Gültigkeit einer Auslegung. Siehe [§37](#37-architekturergänzung--erweiterbare-studienabläufe-2026-12-15) und [046](046_Study_Workflows_and_Personal_Development.de.md).
 
 ---
 
@@ -2691,3 +2694,7 @@ Die wichtigsten Architekturentscheidungen sind:
 8. **Keine Cloud-, KI-, Signatur- oder Compliance-Versprechen in V1.**
 
 Damit entsteht eine Architektur, die schnell zu einer nutzbaren ersten Version führen kann, aber zugleich genug Substanz besitzt, um später zu einer vollständigen SASD-Produktplattform für strukturierte Erkenntnisarbeit ausgebaut zu werden.
+
+## 37. Architekturergänzung – erweiterbare Studienabläufe (2026-12-15)
+
+Siehe [Detailanforderungen und Architekturgrenze](046_Study_Workflows_and_Personal_Development.de.md), CF-009–012 und ADR-001/002/003. Ein stabiles Entry-basiertes Studienobjekt mit offenen Facetten ersetzt getrennte QuickStudy-/SideTrack-/WordStudy-Silos. Ursprung/Anker und gerichtete persistierte Forschungsrelation sind von der Navigation (Breadcrumb, Rückkehr, Entwurf) zu trennen. Application orchestriert atomare Use Cases und Versionsprüfung; Infrastructure persistiert, Host verwaltet Navigation und Benachrichtigung, Fachadapter liefern Bibelreferenzen/Sprachen. Mehrere Ursprünge sind möglich; hierarchische Projektionen dürfen keine Zyklen enthalten, allgemeine Wissensgraphen müssen zyklensicher traversiert werden. Begriffssinne und Belegzuordnung bleiben getrennt von persönlichen Fazits. Ein freiwilliger Übungsplan referenziert Studien, besitzt eigene Ausführung/Reflexion und darf keine geistige Bewertungslogik enthalten. Private Inhalte benötigen separate Sichtbarkeits-/Export-/Such-/Log-Entscheidungen vor Implementierung. Core-Aufnahme nur nach profilneutralem Gate; keine neue Host-, Datenbank- oder Sync-Technologie festgelegt. Kein V1-Scope-Wechsel.

@@ -39,7 +39,8 @@
 22. [Offene Entscheidungen](#22-offene-entscheidungen)
 23. [Abnahmekriterien für V1](#23-abnahmekriterien-für-v1)
 24. [Empfohlene Entwicklungsreihenfolge](#24-empfohlene-entwicklungsreihenfolge)
-25. [Zusammenfassung](#25-zusammenfassung)
+25. [Zusammenfassung](#25-zusammenfassung)  
+26. [Studienfacetten, Herkunft und Training](#26-persistenzergänzung--studienfacetten-herkunft-und-training-2026-12-15)
 
 ---
 
@@ -1609,6 +1610,8 @@ V1-Abbildung:
 - Tags für Themen,
 - EntryLinks für Argumentationsketten.
 
+Auch Kurzstudien und Side Tracks sollen zunächst auf Entry und EntryLink beruhen. Umfangsänderungen erzeugen keine neue Studien-ID. Ein Herkunftsanker referenziert den auslösenden Entry bzw. die Quelle/Edition; ein Navigationszustand ist kein persistierter Wissensgraph. Strukturierte Begriffssinne, Studienfacetten und private Übungsdaten sind erst bei konkretem Bedarf und nach Datenschutzprüfung zu modellieren. Siehe [§26](#26-persistenzergänzung--studienfacetten-herkunft-und-training-2026-12-15) und [046](046_Study_Workflows_and_Personal_Development.de.md).
+
 ### 21.5 Recipe / Food & Health
 
 Nicht in V1:
@@ -1729,3 +1732,7 @@ Spätere Versionen bauen darauf auf:
 - V4: Team, Rollen, Signaturen, Audit, Sync, Verschlüsselung, KI.
 
 Damit unterstützt das Datenbankdesign sowohl einen schnell nutzbaren MVP als auch eine langfristig tragfähige SASD-Produktplattform.
+
+## 26. Persistenzergänzung – Studienfacetten, Herkunft und Training (2026-12-15)
+
+[Detailanforderungen](046_Study_Workflows_and_Personal_Development.de.md) und CF-009–012. Vorerst sind `entries`, `entry_links`, `templates`, Tags und Collections die Basis. Keine separate Kurzstudien-Tabelle. Stabile Studien-ID bleibt bei Umfangs-/Statusänderung erhalten. Bei später nachgewiesenem Bedarf sind getrennte, versionierte Studienfacetten (Art, Umfang, Workflow, Erkenntnisstand), Herkunfts-/Quellenanker (Quelle, Edition, Locator, Fallback), Begriffssinne/Aliase und Ziel-/Plan-/Übungs-/Reflexionsdaten als strukturierte Erweiterung zu evaluieren. Das ist kein DDL-Entwurf. Beziehungsrichtung, Mehrfachursprünge, Idempotenz, Hierarchiezyklus-Prüfung, Archiv-/Löschsemantik, atomarer Create-and-link-Use-Case, optimistische Versionen und Referenzerhalt bei Export/Restore gehören zur Abnahme. Private Reflexionen nicht in gewöhnliche Such-/Exportprojektionen oder Activity-Beschreibungen aufnehmen; Datenhoheit, Backup-Inklusion, Aufbewahrung/Löschung, Zugriffsgrenzen und Sync-Konflikte vor Schemafreigabe klären. Neue nummerierte Migration statt Änderung veröffentlichter Migrationen; keine Migration mit dieser Dokumentation.
