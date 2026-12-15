@@ -50,7 +50,8 @@
 33. [Anhang B: Beispielhafte Interfaces](#33-anhang-b-beispielhafte-interfaces)
 34. [Anhang C: Beispielhafte Datenbanktabellen](#34-anhang-c-beispielhafte-datenbanktabellen)
 35. [Anhang D: Architektur-Checkliste](#35-anhang-d-architektur-checkliste)
-36. [Zusammenfassung](#36-zusammenfassung)
+36. [Zusammenfassung](#36-zusammenfassung)  
+37. [Erweiterbare Studienabläufe](#37-architekturergänzung--erweiterbare-studienabläufe-2026-12-15)
 
 ---
 
@@ -867,6 +868,8 @@ Ab Version 3.0:
 - Eintragstypen je Profil,
 - Statusmodelle je Profil,
 - Templates je Profil.
+
+Künftige Studien- und Übungsabläufe verwenden gemeinsame Entry-/Relation-/Template-Dienste, statt pro Profil eigene Persistenz und Navigation nachzubauen. Der Fachadapter stellt biblische Referenzen und Editionen, Sprachdaten und fachspezifische Vorlagen bereit; er entscheidet nicht automatisch über die Gültigkeit einer Auslegung. Siehe [§37](#37-architekturergänzung--erweiterbare-studienabläufe-2026-12-15) und [046](046_Study_Workflows_and_Personal_Development.de.md).
 
 ---
 

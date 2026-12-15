@@ -41,6 +41,7 @@
 23. [Anhang B: Anforderungskatalog Kurzmatrix](#23-anhang-b-anforderungskatalog-kurzmatrix)  
 24. [Anhang C: Empfohlene GitHub-Repository-Struktur](#24-anhang-c-empfohlene-github-repository-struktur)  
 25. [Zusammenfassung](#25-zusammenfassung)  
+26. [Studienabläufe und Training](#26-ergänzende-funktionsspezifikation--quick-studies-side-tracks-concept-studies-und-training-2026-12-15)  
 
 ---
 
@@ -1338,6 +1339,8 @@ Profil für KI- und Prompt-Experimente.
 ### 12.7 Biblical Research Profil
 
 Profil für länger laufende Themenrecherchen.
+
+Ergänzung: Das Profil unterstützt auch kurze eigenständige Fragen, verzweigte Studien, Wort-/Begriffsstudien und freiwillige Trainingsvorhaben. Es bietet einen Schnellerfassungsweg, lokale Wiedervorlage, Quellen-/Übersetzungsvergleich, dokumentierte Gegenargumente und Rückkehr zum Ursprung. Die gemeinsame Studienidentität bleibt bei Erweiterung erhalten. Übungen und private Reflexion werden mit Studien verknüpft, nicht mit Erkenntnis- oder Reifebewertungen vermischt. Die detaillierten Anforderungen und Abnahmekriterien stehen in [046](046_Study_Workflows_and_Personal_Development.de.md) und §26.
 
 **Eintragstypen:**
 

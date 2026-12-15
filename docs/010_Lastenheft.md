@@ -38,6 +38,7 @@
 21. [Anhang A: Initiale Vorlagen aus Anwendersicht](#21-anhang-a-initiale-vorlagen-aus-anwendersicht)  
 22. [Anhang B: Kompakte Anforderungsliste](#22-anhang-b-kompakte-anforderungsliste)  
 23. [Zusammenfassung](#23-zusammenfassung)  
+24. [Studienabläufe und persönliche Entwicklung](#24-ergänzung-2026-12-15--studienabläufe-und-persönliche-entwicklung)  
 
 ---
 
@@ -1436,6 +1437,8 @@ Das Prompt-Profil verwaltet KI-Prompts, Modellvergleiche, Ergebnisse, Varianten 
 ## 12.6 Biblical-Research-Profil
 
 Dieses Profil unterstützt langfristige Themenrecherche, Bibelstellen, Quellen, Argumentationsketten, offene Fragen, Zwischenfazits und Export nach Markdown/Obsidian/DokuWiki.
+
+Das Profil soll ebenso spontane Fragen ohne umfangreiche Vorbereitung aufnehmen. Anwender können beim Lesen abzweigen, vorhandene Wort-/Begriffsuntersuchungen wiederverwenden und an die ursprüngliche Stelle zurückkehren. Ein Kurzstudium kann ohne erneute Dateneingabe wachsen. Freiwillige persönliche Ziele und Übungen sollen Erkenntnisse in die Lebenspraxis übertragen; die Anwendung bewertet keine geistige Reife und erzwingt keine Auslegung. Siehe [§24](#24-ergänzung-2026-12-15--studienabläufe-und-persönliche-entwicklung) und [046](046_Study_Workflows_and_Personal_Development.de.md).
 
 ## 12.7 Recipe- und Food-&-Health-Profil
 

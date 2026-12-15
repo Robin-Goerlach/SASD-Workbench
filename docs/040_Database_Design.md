@@ -39,7 +39,8 @@
 22. [Offene Entscheidungen](#22-offene-entscheidungen)
 23. [Abnahmekriterien für V1](#23-abnahmekriterien-für-v1)
 24. [Empfohlene Entwicklungsreihenfolge](#24-empfohlene-entwicklungsreihenfolge)
-25. [Zusammenfassung](#25-zusammenfassung)
+25. [Zusammenfassung](#25-zusammenfassung)  
+26. [Studienfacetten, Herkunft und Training](#26-persistenzergänzung--studienfacetten-herkunft-und-training-2026-12-15)
 
 ---
 
@@ -1608,6 +1609,8 @@ V1-Abbildung:
 - Markdown für Bibelstellen, Quellen, Argumente,
 - Tags für Themen,
 - EntryLinks für Argumentationsketten.
+
+Auch Kurzstudien und Side Tracks sollen zunächst auf Entry und EntryLink beruhen. Umfangsänderungen erzeugen keine neue Studien-ID. Ein Herkunftsanker referenziert den auslösenden Entry bzw. die Quelle/Edition; ein Navigationszustand ist kein persistierter Wissensgraph. Strukturierte Begriffssinne, Studienfacetten und private Übungsdaten sind erst bei konkretem Bedarf und nach Datenschutzprüfung zu modellieren. Siehe [§26](#26-persistenzergänzung--studienfacetten-herkunft-und-training-2026-12-15) und [046](046_Study_Workflows_and_Personal_Development.de.md).
 
 ### 21.5 Recipe / Food & Health
 
