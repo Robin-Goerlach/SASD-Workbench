@@ -386,3 +386,7 @@ Eine Funktion ist erst fertig, wenn:
 - CI grün ist,
 - Roadmap/CHANGELOG/Dokumentation den echten Stand wiedergeben,
 - keine unnötige profilspezifische Logik in den Core gezogen wurde.
+
+## 17. Entwicklung von Studien- und Übungsabläufen (2026-12-15)
+
+Vor Implementierung [046](046_Study_Workflows_and_Personal_Development.de.md) lesen und QS/ST/WC/PT-IDs im PR benennen. Vorhandene Entry-/Template-/Relation-/Search-Dienste prüfen; nicht dieselbe Untersuchung für Kurzstudium, Side Track und Wortstudium erneut modellieren. Workflow, Umfang, Art und Erkenntnisstand getrennt halten. Persistierte Herkunft getrennt von Host-Navigation, Entwürfe und Versionskonflikte sicher behandeln; keine stillen Zusammenführungen. Bibeladapter und fachliche Auslegung außerhalb Core; Beispielthemen niemals als feststehende Lehrmeinung implementieren. Private Reflexionen nur mit geprüften Such-/Export-/Log-/Backup-/Notification-Grenzen und synthetischen Testdaten; keine moralische Bewertung. Neue strukturierte Persistenz mit Migration, Komposition, Tests, Export und Recovery in demselben Slice. Keine nicht implementierten Funktionen in README, Release- oder Abnahmedokumenten als fertig kennzeichnen.

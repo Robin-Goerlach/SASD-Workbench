@@ -8,6 +8,8 @@ The project follows a pragmatic form of Semantic Versioning while it is below 1.
 
 ### Added
 
+- Documentation only: planned quick studies/quick capture, branching research, word and concept studies, and voluntary personal development (QS/ST/WC/PT), with bilingual specification, core/profile boundaries, privacy rules, roadmap and future acceptance cases. No implementation, schema migration or change to V1 acceptance status.
+
 - Shared .NET 10 project configuration and pinned SDK.
 - Neutral `Project` and `Entry` domain entities.
 - Application services and repository contracts for projects and entries.

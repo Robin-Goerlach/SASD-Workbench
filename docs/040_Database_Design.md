@@ -1729,3 +1729,7 @@ Spätere Versionen bauen darauf auf:
 - V4: Team, Rollen, Signaturen, Audit, Sync, Verschlüsselung, KI.
 
 Damit unterstützt das Datenbankdesign sowohl einen schnell nutzbaren MVP als auch eine langfristig tragfähige SASD-Produktplattform.
+
+## 26. Persistenzergänzung – Studienfacetten, Herkunft und Training (2026-12-15)
+
+[Detailanforderungen](046_Study_Workflows_and_Personal_Development.de.md) und CF-009–012. Vorerst sind `entries`, `entry_links`, `templates`, Tags und Collections die Basis. Keine separate Kurzstudien-Tabelle. Stabile Studien-ID bleibt bei Umfangs-/Statusänderung erhalten. Bei später nachgewiesenem Bedarf sind getrennte, versionierte Studienfacetten (Art, Umfang, Workflow, Erkenntnisstand), Herkunfts-/Quellenanker (Quelle, Edition, Locator, Fallback), Begriffssinne/Aliase und Ziel-/Plan-/Übungs-/Reflexionsdaten als strukturierte Erweiterung zu evaluieren. Das ist kein DDL-Entwurf. Beziehungsrichtung, Mehrfachursprünge, Idempotenz, Hierarchiezyklus-Prüfung, Archiv-/Löschsemantik, atomarer Create-and-link-Use-Case, optimistische Versionen und Referenzerhalt bei Export/Restore gehören zur Abnahme. Private Reflexionen nicht in gewöhnliche Such-/Exportprojektionen oder Activity-Beschreibungen aufnehmen; Datenhoheit, Backup-Inklusion, Aufbewahrung/Löschung, Zugriffsgrenzen und Sync-Konflikte vor Schemafreigabe klären. Neue nummerierte Migration statt Änderung veröffentlichter Migrationen; keine Migration mit dieser Dokumentation.

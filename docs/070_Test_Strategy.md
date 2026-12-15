@@ -392,3 +392,7 @@ Eine persistente Core- oder Host-Funktion gilt als testseitig fertig, wenn:
 - host-spezifische Datenpfad-/Startlogik nicht auf normalen Datenbestand zurückfallen kann,
 - Release-Build ohne Warnungen erfolgreich ist,
 - CI grün ist.
+
+## 14. Zukünftige Abnahme – Studienabläufe und Training (2026-12-15)
+
+Die Szenarien A-Q1–A-X1 im [Anforderungssupplement](046_Study_Workflows_and_Personal_Development.de.md) sind die Traceability-Basis für QS/ST/WC/PT. Domain: unabhängige Facetten, stabile ID, Richtungen, Zyklus-/Duplikatregeln; Application: Capture ohne Pflichtfelder, Rückkehr/Entwurf, Wiederverwendung, erweiterbare Pläne, Privatheit/opt-in, fehlende Quelle und Fehlerpfade; Infrastructure: atomare Speicherung, Optimistic Concurrency, Migration, Neustart, Export/Restore, stabile Links und keine private Textausgabe. Host: Offline-Schnellerfassung, tiefe Abzweigung, fehlender Anker, Gegenüberstellung von Quellen, pausieren/überspringen und diskrete Erinnerung; manuelle Abnahme, soweit UI nicht automatisiert. Keine moralischen Scores oder erzwungene Schlussfolgerung. Fiktive Fixtures; Test-Scope/Version angeben, keine Ergebnisse erfinden. V1-Checkliste 080, Findings 086 und bestehende CI-Gates bleiben unverändert; die neuen Szenarien erst mit ihrem jeweiligen Implementierungsslice aktivieren.

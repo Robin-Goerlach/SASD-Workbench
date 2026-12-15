@@ -2155,3 +2155,7 @@ Die wichtigsten Entscheidungen lauten:
 8. **Dokumentation und Testbarkeit von Anfang an berücksichtigen.**
 
 Damit entsteht ein realistischer Weg zu einem schnell nutzbaren Produkt, das später zu einer ernsthaften SASD-Plattform für strukturierte Erkenntnisarbeit ausgebaut werden kann.
+
+## 26. Ergänzende Funktionsspezifikation – Quick Studies, Side Tracks, Concept Studies und Training (2026-12-15)
+
+Das [Studienablauf-Supplement](046_Study_Workflows_and_Personal_Development.de.md) ist die maßgebliche Detailanforderung für QS-001–016, ST-001–008, WC-001–007 und PT-001–010 einschließlich Abnahmeszenarien A-Q1–A-X1. Es ergänzt F-020/021, F-030/031, F-050, F-070/071, F-080/081, F-100/101 und §12.7. Die erste Ausbaustufe nutzt Entry, Vorlagen, Suche und typisierte Links; ein Kurzstudium wird nicht in eine andere Tabelle kopiert. Studienart, Umfang, Arbeitsstatus, Erkenntnisstand und Herkunft sind getrennte Dimensionen. Das Bibelprofil liefert Referenzen, Urtext-/Übersetzungsvergleich und fachliche Inhalte; allgemeine Erfassung und Verknüpfung bleiben neutral. Freiwillige Übungen, Reflexion und Erinnerungen sind nur unter den Datenschutz- und Ethikregeln des Supplements umzusetzen. Diese Erweiterung ist geplant und kein rückwirkendes Muss der bestehenden V1-Abnahme.

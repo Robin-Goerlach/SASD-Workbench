@@ -136,7 +136,7 @@ The common Workbench roadmap includes reusable capabilities derived from multipl
 
 Research questions, source entries, observations, hypotheses and typed relations already have neutral V1 building blocks. Timeline, generalized Resources, annotations, Context Snapshots and structured Measurements remain later roadmap work.
 
-The common core does not contain medical, biblical, Linux-specific or other profile-specific interpretation.
+Planned study workflows include quick question capture, branching research with return context, reusable word/concept studies and voluntary practice/reflection. These are requirements, not implemented features; see [046](docs/046_Study_Workflows_and_Personal_Development.md). Scripture, linguistic/theological content and spiritual development remain specialist-profile responsibilities. The common core does not contain medical, biblical, Linux-specific or other profile-specific interpretation.
 
 ---
 
@@ -210,6 +210,7 @@ Core project documentation:
 - [030 – Architektur](docs/030_Architektur_Dokument.md)
 - [040 – Database Design](docs/040_Database_Design.md)
 - [045 – Cross-Cutting Features](docs/045_Cross_Cutting_Features.md)
+- [046 – Study Workflows and Personal Development](docs/046_Study_Workflows_and_Personal_Development.md) ([Deutsch](docs/046_Study_Workflows_and_Personal_Development.de.md))
 - [050 – Development Roadmap](docs/050_Development_Roadmap.md)
 - [060 – Developer Guide](docs/060_Developer_Guide.md)
 - [070 – Test Strategy](docs/070_Test_Strategy.md)

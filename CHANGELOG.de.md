@@ -8,6 +8,8 @@ Solange das Projekt unter Version 1.0 liegt, folgt es einer pragmatischen Form d
 
 ### Hinzugefügt
 
+- Nur Dokumentation: geplante Kurzstudien/Schnellerfassung, Forschungsabzweigungen, Wort-/Begriffsstudien und freiwillige persönliche Entwicklung (QS/ST/WC/PT), zweisprachige Spezifikation, Core-/Profilgrenzen, Datenschutzregeln, Roadmap und künftige Abnahmefälle. Keine Implementierung, Schema-Migration oder Änderung des V1-Abnahmestatus.
+
 - Gemeinsame .NET-10-Projektkonfiguration und festgelegtes SDK.
 - Neutrale Domain-Entitäten `Project` und `Entry`.
 - Application-Dienste und Repository-Verträge für Projekte und Einträge.

@@ -1993,3 +1993,7 @@ Die wichtigste Priorisierung lautet:
 5. Erst später Team, Sync, Verschlüsselung, KI und Profi-Compliance-Funktionen.
 
 Damit bleibt das Projekt realistisch, schnell nutzbar und zugleich strategisch ausbaufähig.
+
+# 24. Ergänzung 2026-12-15 – Studienabläufe und persönliche Entwicklung
+
+Die Produktvision umfasst spontane Kurzstudien, wiederaufnehmbare Forschungsabzweigungen, quellenbasierte Wort-/Begriffsstudien und freiwillige persönliche Anwendung von Erkenntnissen. Die Ziele und Anwenderanforderungen QS-001–016, ST-001–008, WC-001–007 und PT-001–010 stehen im [Anforderungssupplement](046_Study_Workflows_and_Personal_Development.de.md). Es konkretisiert insbesondere LH-011, LH-012, LH-013, LH-030, LH-041, LH-075 sowie lokale Datenhoheit und Portabilität. Keine separate Projektanlage für jede Frage, kein Duplizieren bei wachsendem Umfang, keine erzwungene Lehrmeinung oder moralische Bewertung. Frühe Nutzbarkeit vor komplexer Automatisierung; V1-Abnahme und spätere Mobil-/Sync-Grenzen bleiben bestehen.

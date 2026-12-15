@@ -386,3 +386,7 @@ Mindestens erforderlich:
 > Fachprofile dürfen den Core fordern, aber nicht verformen.
 
 Neue Anforderungen aus Health, Biblical Research, Linux Admin, Lab oder anderen Workbenches werden zuerst fachlich verstanden und danach auf eine wiederverwendbare Core-Abstraktion geprüft. Nur diese Abstraktion wird in die gemeinsame Codebase übernommen.
+
+## 12. Zusätzliche Ausbaureihenfolge – Studien und Anwendung (2026-12-15)
+
+[Anforderungssupplement](046_Study_Workflows_and_Personal_Development.de.md), CF-009–012. Nach Stabilisierung/realer V1-Abnahme frühzeitig einen nutzbaren vertikalen Slice liefern: (1) Frage/Quick Capture, Eingang, Wiederaufnahme und Vorlagen; (2) Side Track mit Ursprung, Rückkehr, Verlinken vorhandener Untersuchung; (3) einfache Wort-/Begriffsvorlage und Quellen-/Bibelstellenverweise im Fachprofil; (4) freiwillige Ziel-/Übungsvorlage und Reflexion erst nach Datenschutzprüfung. Vorhandene manuelle Entries können bereits Vorarbeit ermöglichen, sind keine fertige Spezialfunktion. Danach strukturierte Facetten, Begriffslexikon/Backlinks, Planinstanzen und diskrete Erinnerungen, bessere Quellenanker und Vergleiche. Mobil/Sync/Sprachaufnahme, automatische Vorschläge und Graphvisualisierung später und nur bei Bedarf. Keine komplette Bibelbibliothek, KI oder Übersetzungswerkbank als Voraussetzung für den ersten Studiennutzen. Reihenfolge ist ein Planungsvorschlag, keine neue feste Versionszusage; bestehenden Roadmap-Gates und Core-Aufnahmekriterien folgen.
